@@ -1,1 +1,1 @@
-Welcome to the world-sim wiki!
+Welcome to the World Simulator wiki!
